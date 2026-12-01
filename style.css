@@ -1,0 +1,857 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+body {
+  background: #6ea8d8;
+}
+header {
+  background: rgb(110, 146, 192);
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  padding: 20px 10px;
+  box-shadow: 0 5px 11px beige;
+  gap: 10px !important;
+}
+header > div, header > a {
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+header img {
+  width: 150px !important;
+  height: 80px !important;
+  object-fit: contain !important;
+  border-radius: 50%;
+}
+header h1 {
+  font-size: 1.4rem;
+  color: #6dabdf !important;
+  line-height: 1.1;
+}
+header h1 span {
+  color: #00b894 !important;
+}
+header nav ul {
+  display: flex !important;
+  gap: 10px !important;
+  list-style: none !important;
+  align-items: center !important;
+  background: rgb(171, 219, 231) !important;
+}
+header nav a {
+  display: flex !important;
+  text-decoration: none;
+  color: #1168af;
+  font-weight: 700;
+  font-size: 15px;
+  transition: 0.3s;
+}
+header nav a:hover {
+  color: #9cdacd !important;
+  border-bottom: 3px solid #9fdace;
+  padding-bottom: 4px;
+}
+header nav li:last-child a {
+  background: #a3dfd3;
+  color: rgb(222, 236, 236);
+  padding: 10px 18px;
+  border-radius: 50px;
+}
+header nav li:last-child a:hover {
+  background: #9dbfdb;
+  border-bottom: none;
+}
+.navbar .nav-link{
+    color: #084d85 !important;
+    font-weight: 700;
+    margin: 0 6px;
+    transition: 0.3s;
+}
+.navbar .nav-link:hover{
+    color:rgb(121, 174, 235) !important;
+    transform: translateY(-2px);
+}
+main{
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+main section article{
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    text-align: center;
+    margin-bottom: 30px;
+}
+main section article h2{
+    font-size: clamp(1.6rem,4vm,2.4rem);
+    font-weight: 800;
+    color: #084d85;
+    margin-bottom: 15px;
+}
+main section article p{
+    color: #555;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+}
+main section article img{
+    width: 100%;
+    max-width: 700px;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+main h3{
+    color: #0a6ebd;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin: 25px 0 15px 0;
+}
+main ul{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+main ul li{
+    background: #eaf4ff;
+    padding: 12px 20px;
+    border-radius: 50px;
+    font-weight: 600;
+    color: #084d85;
+    font-size: 0.95rem;
+}
+.specialites{
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.specialites + h2,div:has(.specialites)h2{
+    text-align: center;
+}
+.specialites article{
+    background: white;
+    width: 320px;
+    padding: 0 0 20px 0;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    text-align: center;
+}
+.specialites article:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+.card-img-top{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.specialites h3{
+    color: #084d85;
+    margin: 15px 0 8px 0;
+}
+.specialites p{
+    color: #666;
+    padding: 0 15px;
+    font-size: 0.95rem;
+}
+.medecins{
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.medecin{
+    background: white;
+    width: 320px;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    text-align: center;
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+.medecin:hover{
+    transform:translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.13);
+}
+.medecin img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+}
+.medecin p{
+    color: #666;
+    font-size: 0.95rem;
+    padding: 0 15px;
+}
+.medecin button{
+    background: #0a6ebd;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 50px;
+    font-weight: 700;
+    cursor: pointer;
+    margin: 12px 0;
+    transition: 0.3s;
+}
+.medecin button:hover{
+    background: #00b894;
+    transform: scale(1.05);
+}
+.medecin a{
+    display: block;
+    color: #0a6ebd;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin: 4px 0;
+}
+.medecin a:hover{
+    color: #00b894;
+    text-decoration: underline;
+}
+.pourquoi{
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    text-align: center;
+    margin: 40px auto;
+    max-width: 1000px;
+}
+.pourquoi h2{
+    color: #084d85;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+.pourquoi img{
+    width: 100%;
+    max-width: 650px;
+    border-radius: 12px;
+    margin: 10px 0 20px 0;
+}
+.pourquoi p{
+    color: #555;
+    line-height: 1.7;
+    font-size: 1.05rem;
+}
+main article:last-of-type{
+    background: #0a6ebd;
+    padding: 40px 30px;
+    border-radius: 18px;
+    text-align: center;
+}
+main article:last-of-type h2{
+    color:white
+}
+main article:last-of-type p{
+    color:#eaf4ff
+}
+main article:last-of-type a{
+    display: inline-block;
+    background: #00b894;
+    color: white;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 50px;
+    font-weight: 800;
+}
+footer{
+    background: #084d85;
+    color: white;
+    padding: 40px 20px;
+    margin-top: 50px;
+}
+footer >div{
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+    text-align: left;
+}
+footer h3{
+    color: #00b894;
+    font-weight: 800;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+}
+footer h2{
+    color: #00b894;
+    font-weight: 800;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+}
+footer p{
+    margin: 6px 0;
+    line-height: 1.6;
+    color: #eaf4ff;
+}
+footer a{
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+footer a:hover{
+    color:#00b894;
+    text-decoration: underline;
+}
+.social-links{
+    display:flex;
+    flex-direction: column;
+    gap:10px
+}
+.social-links a{
+    background: rgb(59, 129, 221);
+    padding: 10px 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.social-links a:hover{
+    background: #00b894;
+    color: white;
+    text-decoration: none;
+    transform: translateX(5px);
+}
+body{
+    background-image: url(1111111111.jpg) !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-attachment: fixed !important;
+    background-repeat: no-repeat !important;
+}
+.page-apropos section:first-child {
+  background-image: linear-gradient(rgba(8,77,133,0.7), rgba(0,184,148,0.6)), url('background.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 70px 20px;
+  border-radius: 0 0 30px 30px;
+}
+
+.page-apropos section:first-child h2 {
+  color: white !important;
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.page-apropos section:first-child p {
+  color: white !important;
+  font-size: 20px;
+}
+.page-apropos main section {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.page-apropos main h3 {
+  color: #1c5788;
+  font-size: 26px;
+  margin-bottom: 15px;
+  border-left: 5px solid #02bda1;
+  padding-left: 12px;
+}
+
+.page-apropos main p, main li {
+  color: black;
+  font-size: 20px;
+  line-height: 2.0;
+}
+.page-apropos main img {
+  width: 100%;
+  border-radius: 20px;
+  margin-top: 15px;
+}
+.page-apropos main ul {
+  list-style: none;
+  padding: 0;
+}
+.page-apropos main ul li {
+  background: #f0f9ff;
+  padding: 12px 15px;
+  margin-bottom: 8px;
+  border-radius: 12px;
+}
+.page-apropos main section:nth-child(4) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.page-apropos main section:nth-child(4) h3 {
+  width: 100%;
+}
+
+.page-apropos main section:nth-child(4) div {
+  background: rgb(152, 200, 228);
+  border: 1px solid #eee;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+  border-radius: 18px;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+}
+
+.page-apropos main section:nth-child(4) div h4 {
+  font-size: 19px;
+  color: #084d85;
+  margin-bottom: 8px;
+}
+.page-apropos main section:nth-child(5) {
+  background: #1670b9;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  border-radius: 20px;
+  max-width: 900px;
+}
+.page-apropos main section:nth-child(5) h3 {
+  color: white;
+  border: none;
+  padding: 0;
+  text-align: center;
+}
+.page-apropos main section:nth-child(5) p {
+  color: white;
+  display: inline-block;
+  margin: 10px 20px;
+  font-size: 17px;
+}
+.page-apropos main section:nth-child(5) strong {
+  color: #8deedb;
+  font-size: 24px;
+  display: block;
+}
+.page-apropos main section:last-child {
+  text-align: center;
+}
+.page-apropos main section:last-child a {
+  display: inline-block;
+  background: #00b894;
+  color: white !important;
+  padding: 13px 28px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+}
+.page-apropos main section:nth-child(4) div {
+  display: flex !important;
+  gap: 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.page-apropos main section:nth-child(4) div > div {
+  flex: 1;
+  min-width: 220px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.page-apropos main section:nth-child(5) div {
+  display: flex !important;
+  gap: 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.page-apropos main section:nth-child(5) div > div {
+  flex: 1;
+  min-width: 220px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+/* ===== Page Spécialités Spéciale ===== */
+
+.page-specialites main {
+  display: flex !important;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  padding: 30px 20px;
+}
+
+.page-specialites main section {
+  flex: 1 1 320px;
+  max-width: 420px;
+  background: white !important;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+  text-align: left;
+}
+
+.page-specialites main section a {
+  display: inline-block;
+  background: #588bc2;
+  color: white !important;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 12px;
+}
+/* Boite l ekher wa7dha - Spéciale */
+.page-specialites main section:last-child {
+  flex: 1 1 100% !important;
+  max-width: 900px !important;
+  background: #64a2e4!important;
+  color: rgb(155, 206, 230) !important;
+  text-align: center !important;
+  padding: 35px !important;
+  margin-top: 10px;
+  border: 3px solid white !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.page-specialites main section:last-child h2{
+  color: #FFD700 !important;
+}
+.page-specialites main section:last-child p {
+  color: white !important;
+}
+/* Titre Nos Spécialités - Mezyen */
+.page-specialites main section:first-child {
+  flex: 1 1 100% !important;
+  max-width: 900px !important;
+  background: #64a2e4 !important;
+  text-align: center !important;
+  padding: 45px 30px !important;
+  border: none !important;
+  box-shadow: 0 10px 30px rgba(0,123,255,0.3) !important;
+}
+
+.page-specialites main section:first-child * {
+  color: white !important;
+}
+.page-specialites main section:first-child h1,
+.page-specialites main section:first-child h2 {
+  font-size: 42px !important;
+  font-weight: 900 !important;
+  margin-bottom: 10px !important;
+}
+.page-specialites main section:first-child p {
+  font-size: 19px !important;
+  opacity: 0.95 !important;
+}
+/* ===== PAGE SERVICES - Version Mezyena ===== */
+
+/* L page l kol: 7ot l boites 3la jnab b3adhom */
+.page-services main {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 20px !important;
+  justify-content: center !important;
+  padding: 20px !important;
+}
+
+/* Titre kbir */
+.page-services main section:first-child {
+  flex: 1 1 100% !important;
+  max-width: 900px !important;
+  background: #64a2e4 !important;
+  text-align: center !important;
+  padding: 45px 30px !important;
+  border: none !important;
+  border-radius: 20px !important;
+}
+.page-services main section:first-child * {
+  color: white !important;
+}
+.page-services main section:first-child h2 {
+  font-size: 42px !important;
+  font-weight: 900 !important;
+}
+
+/* Boites l services - 3 fi ligne */
+.page-services main section {
+  flex: 1 1 300px !important;
+  max-width: 350px !important;
+  background: white !important;
+  border-radius: 20px !important;
+  padding: 30px 20px !important;
+  text-align: center !important;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1) !important;
+  border: 1px solid #eee !important;
+}
+
+.page-services main section h2 {
+  font-size: 24px !important;
+  color: #64a2e4 !important;
+  margin-bottom: 10px !important;
+}
+
+/* Bouton azre9 */
+.page-services main section a {
+  display: inline-block !important;
+  background: #64a2e4  !important;
+  color: white !important;
+  padding: 12px 25px !important;
+  border-radius: 50px !important;
+  text-decoration: none !important;
+  font-weight: bold !important;
+  margin-top: 15px !important;
+}
+
+/* Boite ekher */
+.page-services main section:last-child {
+  flex: 1 1 100% !important;
+  max-width: 900px !important;
+  background: #64a2e4 !important;
+}
+.page-services main section:last-child * {
+  color: white !important;
+}
+.page-services main section:last-child h2 {
+  color: rgb(24, 86, 219) !important;
+}
+.page-services main section:last-child a {
+  background: #FFD700 !important;
+  color: #004a99 !important;
+}
+/* FORMULAIRE - Rendez-vous - TEBE3 L PAGET LOUKHRIN */
+.form-box {
+  background: white;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  max-width: 650px;
+  margin: 0 auto;
+}
+.form-box label {
+  display: block;
+  font-weight: bold;
+  color: #0a4a8a;
+  margin-top: 18px;
+  margin-bottom: 6px;
+  text-align: left;
+}
+.form-box input, .form-box select, .form-box textarea {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 16px;
+  background: #f9f9f9;
+}
+.form-box textarea { height: 100px; }
+.form-box button {
+  width: 100%;
+  background: #0a4a8a;
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 50px;
+  font-size: 19px;
+  font-weight: bold;
+  margin-top: 25px;
+  cursor: pointer;
+}
+.petit { text-align: center; margin-top: 15px; color: #555; }
+header {
+  background: #0a4a8a;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 {
+  color: white;
+  font-size: 28px;
+  line-height: 1.1;
+}
+header nav {
+  background: #8fd0c5;
+  padding: 15px 20px;
+  border-radius: 5px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+header nav a {
+  color: #222;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* HERO - L BOITE L DEGRADÉ */
+.hero {
+  max-width: 1000px;
+  margin: 20px auto 0 auto;
+  background: linear-gradient(135deg, #5bb8a8, #0a3d62);
+  border-radius: 20px;
+  text-align: center;
+  padding: 60px 20px;
+  color: white;
+}
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+.hero p {
+  font-size: 19px;
+}
+
+/* INTRO - | Réserver maintenant */
+.intro {
+  max-width: 1000px;
+  margin: 20px auto 0 auto;
+  padding: 0 20px;
+}
+.intro h2 {
+  color: #0a4a8a;
+  font-size: 28px;
+}
+.intro p {
+  color: #555;
+  margin-top: 5px;
+}
+
+/* FORMULAIRE - L BOITE L BIDHA */
+.form-box {
+  max-width: 650px;
+  margin: 20px auto;
+  background: white;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+.form-box label {
+  display: block;
+  font-weight: bold;
+  color: #0a4a8a;
+  margin-top: 18px;
+  margin-bottom: 6px;
+}
+.form-box input,
+.form-box select,
+.form-box textarea {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 16px;
+  background: #f9f9f9;
+}
+.form-box textarea {
+  height: 100px;
+}
+.form-box button {
+  width: 100%;
+  background: #0a4a8a;
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 50px;
+  font-size: 19px;
+  font-weight: bold;
+  margin-top: 25px;
+  cursor: pointer;
+}
+.petit {
+  text-align: center;
+  margin-top: 15px;
+  color: #555;
+}
+
+/* FOOTER */
+footer {
+  background: #0a4a8a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+/* TELEPHONE */
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+  header nav {
+    justify-content: center;
+  }
+  .hero h2 {
+    font-size: 32px;
+  }
+}
+.cartes {
+  display: flex !important;
+  flex-direction: row !important;
+  gap: 20px;
+  justify-content: center;
+  align-items: stretch;
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.carte {
+  flex: 1 !important;
+  background: rgb(90, 194, 207);
+  border-radius: 20px;
+  padding: 25px 20px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  max-width: 320px;
+  min-width: 250px;
+}
+
+.carte h2 {
+  color: #0a4a8a;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.carte p {
+  color: black;
+  font-size: 16px;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+/* HERO MRIGEL ZEDA */
+.hero {
+  max-width: 1000px !important;
+  margin: 20px auto 0 auto !important;
+  background: linear-gradient(135deg, #5bb8a8, #0a3d62);
+  border-radius: 20px;
+  text-align: center;
+  padding: 50px 20px;
+  color: white;
+}
+
+.intro {
+  max-width: 1000px;
+  margin: 20px auto 0 auto;
+  padding: 0 20px;
+}
